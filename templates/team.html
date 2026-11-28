@@ -498,7 +498,7 @@
     {% for pos, info in position_check.positions.items() %}
       {% if info.count != info.target %}{{ pos }}: {{ info.count }}/{{ info.target }}{% if info.count < info.target %} (need {{ info.target - info.count }} more){% else %} ({{ info.count - info.target }} too many){% endif %}{% if not loop.last %}, {% endif %}{% endif %}
     {% endfor %}
-    — you'll score 0 points for this gameweek unless it's corrected{% if not gw_locked %} before it locks{% endif %}.
+    {% if position_check.over %}— too many starters means you'll score 0 points for this gameweek unless it's corrected{% if not gw_locked %} before it locks{% endif %}.{% else %}— each empty starting spot scores 0 points{% if not gw_locked %} unless it's filled before it locks{% endif %}.{% endif %}
   </div>
   {% endif %}
 
@@ -548,7 +548,7 @@
     {% for pos, info in plan_position_check.positions.items() %}
       {% if info.count != info.target %}{{ pos }}: {{ info.count }}/{{ info.target }}{% if info.count < info.target %} (need {{ info.target - info.count }} more){% else %} ({{ info.count - info.target }} too many){% endif %}{% if not loop.last %}, {% endif %}{% endif %}
     {% endfor %}
-    — it will score 0 points for GW{{ plan_gw }} unless corrected before it locks.
+    {% if plan_position_check.over %}— too many starters means it will score 0 points for GW{{ plan_gw }} unless corrected before it locks.{% else %}— each empty starting spot will score 0 points unless it's filled before it locks.{% endif %}
   </div>
   {% endif %}
 

@@ -3253,8 +3253,12 @@ def check_position_counts(conn, manager_id, gw):
     lineup in a given gw. Mirrors the client-side check in team.html's
     updateFormationSummary() so the warning is visible on page load too,
     not just after a JS-driven edit. Returns
-    {'positions': {'FW': {'count':2,'target':2}, ...}, 'ok': bool} — 'ok' is
-    False if ANY position is short OR over its target."""
+    {'positions': {'FW': {'count':2,'target':2}, ...}, 'ok': bool, 'over': bool}
+    — 'ok' is False if ANY position is short OR over its target (drives the
+    yellow warning); 'over' is True only if some position has MORE starters
+    than its target, which is the only case that forfeits the gameweek (a
+    short position just scores 0 for the empty slot -- league rule change
+    2026-11-28)."""
     rows = conn.execute("""
         SELECT position_slot, COUNT(*) as cnt
         FROM rosters
@@ -3263,13 +3267,15 @@ def check_position_counts(conn, manager_id, gw):
     """, (manager_id, gw, gw)).fetchall()
     counts = {r['position_slot']: r['cnt'] for r in rows}
     positions = {}
-    ok = True
+    ok, over = True, False
     for pos, target in POSITION_TARGETS.items():
         count = counts.get(pos, 0)
         positions[pos] = {'count': count, 'target': target}
         if count != target:
             ok = False
-    return {'positions': positions, 'ok': ok}
+        if count > target:
+            over = True
+    return {'positions': positions, 'ok': ok, 'over': over}
 
 
 def check_ir_eligibility(conn, manager_id, gw, season=DRAFT_SEASON):
@@ -3362,8 +3368,11 @@ def gw_fully_scraped(conn, season, gw_number):
 def finalize_gw_results(conn, gw_number, season=DRAFT_SEASON):
     """
     Compute and persist final results for every matchup in a gameweek. A
-    manager whose starter lineup fails check_position_counts is forced to 0
-    for the gw regardless of what they actually earned — every player is
+    manager whose starter lineup has MORE starters in any position than
+    allowed (check_position_counts 'over') is forced to 0 for the gw
+    regardless of what they actually earned; a lineup that's merely short
+    somewhere just scores what its starters earned (the empty slot is 0) —
+    every player is
     individually locked by the time the gw's last match kicks off, so the
     formation check gives the same answer here (post-scrape) as it would
     have at that exact instant. Idempotent: safe to call again for the same
@@ -3393,13 +3402,16 @@ def finalize_gw_results(conn, gw_number, season=DRAFT_SEASON):
         scores = {}
         for manager_id in (mu['team_a_id'], mu['team_b_id']):
             raw_score, _ = calc_team_score_for_gw(conn, manager_id, gw_number, season=season)
-            formation_ok = check_position_counts(conn, manager_id, gw_number)['ok']
+            position_check = check_position_counts(conn, manager_id, gw_number)
+            formation_ok = not position_check['over']
             ir_check = check_ir_eligibility(conn, manager_id, gw_number)
             final_score = raw_score if (formation_ok and ir_check['ok']) else 0.0
             if not formation_ok:
+                over = ', '.join(f"{p} {i['count']}/{i['target']}"
+                                 for p, i in position_check['positions'].items() if i['count'] > i['target'])
                 log_audit(
                     conn, manager_id, 'scoring', 'invalid_lineup_penalty',
-                    f"GW{gw_number}: lineup wasn't formation-valid at last kickoff — "
+                    f"GW{gw_number}: too many starters at last kickoff ({over}) — "
                     f"score forced to 0 (would have been {round(raw_score, 2)})",
                     {"gw_number": gw_number, "season": season, "raw_score": raw_score}
                 )
