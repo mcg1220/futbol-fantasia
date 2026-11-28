@@ -297,10 +297,13 @@ def click_tab(page, side, tab, container_id, max_retries=3):
     for attempt in range(1, max_retries + 1):
         try:
             page.evaluate(f"document.querySelector(\"a[href='{href}']\").click()")
-            # Wait for actual rows to appear in the target container, not just a fixed sleep
+            # Wait for actual PLAYER rows in the target container, not just a
+            # fixed sleep -- and not just any row: when WhoScored refuses the
+            # tab's stats feed, the table gets a single "There are no results
+            # to display" row, which used to pass this check and upload zeros.
             page.wait_for_selector(
-                f"#{container_id} #player-table-statistics-body tr",
-                timeout=6000
+                f"#{container_id} #player-table-statistics-body tr a.player-link",
+                timeout=8000
             )
             return True
         except Exception as e:

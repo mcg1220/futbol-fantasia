@@ -181,7 +181,10 @@ def scrape_match_plain_playwright(match_id):
     all_players = list(home_players.values()) + list(away_players.values())
     print(f"  Scraped {len(home_players)} home, {len(away_players)} away players.")
     if tab_failures:
-        print(f"  ⚠️⚠️  TAB LOAD FAILURES: {', '.join(tab_failures)}")
+        # A missing tab means a whole stat category silently scores 0 for one
+        # side -- never upload that (this is how GW12 went in summary-only).
+        raise Exception(f"stats tab(s) didn't load: {', '.join(tab_failures)} -- NOT uploading this "
+                        f"match (it would score those stats as 0); re-run it later")
 
     return all_players, home_team, away_team, goals_home, goals_away
 
