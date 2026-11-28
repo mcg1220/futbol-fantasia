@@ -94,6 +94,27 @@ def load_match_page(page, url, attempts=3, wait=SITE_DOWN_RETRY_WAIT_SECONDS):
                         f"try this match again later")
 
 
+def scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+    """Saves come from a second page (/live). Loading it in the same browser
+    session that just went through the four stats tabs gets an empty page
+    from WhoScored (seen 2026-11-28 with Playwright 1.65 / Chrome 159: the
+    totalSaves box never renders), while a fresh browser gets it straight
+    away -- the same reason the other WhoScored scripts use a fresh browser
+    per page load."""
+    browser = p.chromium.launch(headless=True)
+    try:
+        page = browser.new_context(user_agent=UA).new_page()
+        page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
+        return scraper.scrape_saves(page, match_id, home_team, away_team, home_players, away_players)
+    finally:
+        browser.close()
+
+
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+      "AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/120.0.0.0 Safari/537.36")
+
+
 def scrape_match_plain_playwright(match_id):
     """Same flow as scraper.py's scrape_match(), but with plain playwright
     + a custom desktop UA instead of scraper.py's current patchright setup."""
@@ -107,11 +128,7 @@ def scrape_match_plain_playwright(match_id):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         try:
-            context = browser.new_context(
-                user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                           "AppleWebKit/537.36 (KHTML, like Gecko) "
-                           "Chrome/120.0.0.0 Safari/537.36"
-            )
+            context = browser.new_context(user_agent=UA)
             page = context.new_page()
             page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
 
@@ -152,10 +169,10 @@ def scrape_match_plain_playwright(match_id):
             # Saves feed goalkeeper points. Uploading without them silently
             # under-scores both keepers, and a normal re-run won't repair it
             # (existing rows are skipped), so retry once and otherwise refuse.
-            if not scraper.scrape_saves(page, match_id, home_team, away_team, home_players, away_players):
+            if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
                 print(f"    ⚠️  Saves failed -- waiting {SITE_DOWN_RETRY_WAIT_SECONDS}s and trying once more...")
                 time.sleep(SITE_DOWN_RETRY_WAIT_SECONDS)
-                if not scraper.scrape_saves(page, match_id, home_team, away_team, home_players, away_players):
+                if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
                     raise Exception("could not get goalkeeper saves -- NOT uploading this match "
                                     "(partial data would under-score both keepers); re-run it later")
         finally:
