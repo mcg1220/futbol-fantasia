@@ -51,6 +51,8 @@ import urllib.request
 
 import scraper
 from playwright.sync_api import sync_playwright
+from camoufox.sync_api import Camoufox
+from camoufox import NewBrowser
 
 DEFAULT_SITE = "https://futbol-fantasia.onrender.com"
 
@@ -94,14 +96,17 @@ def load_match_page(page, url, attempts=3, wait=SITE_DOWN_RETRY_WAIT_SECONDS):
                         f"try this match again later")
 
 
-def scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+# def scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+def scrape_saves_fresh(browser, match_id, home_team, away_team, home_players, away_players):
     """Saves come from a second page (/live). Loading it in the same browser
     session that just went through the four stats tabs gets an empty page
     from WhoScored (seen 2026-11-28 with Playwright 1.65 / Chrome 159: the
     totalSaves box never renders), while a fresh browser gets it straight
     away -- the same reason the other WhoScored scripts use a fresh browser
     per page load."""
-    browser = p.chromium.launch(headless=True)
+    
+    # browser = p.chromium.launch(headless=True)
+    # browser = NewBrowser(p, headless=True)
     try:
         page = browser.new_context(user_agent=UA).new_page()
         page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
@@ -125,12 +130,15 @@ def scrape_match_plain_playwright(match_id):
     url = scraper.build_match_url(match_id)
     print(f"Scraping: {url}")
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+    # with sync_playwright() as p:
+        # browser = NewBrowser(p, headless=True)
+        # browser = p.chromium.launch(headless=True)
+    with Camoufox(headless=False) as browser:
         try:
-            context = browser.new_context(user_agent=UA)
-            page = context.new_page()
-            page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
+            # context = browser.new_context(user_agent=UA)
+            # page = context.new_page()
+            # page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
+            page = browser.new_page()
 
             print("  Loading page...")
             load_match_page(page, url)
@@ -169,10 +177,12 @@ def scrape_match_plain_playwright(match_id):
             # Saves feed goalkeeper points. Uploading without them silently
             # under-scores both keepers, and a normal re-run won't repair it
             # (existing rows are skipped), so retry once and otherwise refuse.
-            if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+            # if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+            if not scrape_saves_fresh(browser, match_id, home_team, away_team, home_players, away_players):
                 print(f"    ⚠️  Saves failed -- waiting {SITE_DOWN_RETRY_WAIT_SECONDS}s and trying once more...")
                 time.sleep(SITE_DOWN_RETRY_WAIT_SECONDS)
-                if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+                # if not scrape_saves_fresh(p, match_id, home_team, away_team, home_players, away_players):
+                if not scrape_saves_fresh(browser, match_id, home_team, away_team, home_players, away_players):
                     raise Exception("could not get goalkeeper saves -- NOT uploading this match "
                                     "(partial data would under-score both keepers); re-run it later")
         finally:
@@ -255,7 +265,8 @@ def send_profile_positions(opener, site, added):
     leave the match-slot position in place."""
     from scrape_new_player_positions import profile_positions
     found = {}
-    with sync_playwright() as p:
+    # with sync_playwright() as p:
+    with Camoufox() as p:
         for a in added:
             time.sleep(random.uniform(4, 8))
             try:
