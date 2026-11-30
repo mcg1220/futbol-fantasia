@@ -1,0 +1,401 @@
+,matchid,league,player,date,team,accessed,opponent,Loc,G,A,PKSave,Ylw,Red,GLC,LMT,ELG,OG,MotM,SubOffMin,SubOnMin,SoT,KP,Drb,tkl,int,clr,blk,saves,AccCross,AccLB,GW
+0,1983831,Premier League - 2026/2027,Senne Lammens,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,7,12
+1,1983831,Premier League - 2026/2027,Diogo Dalot,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,2,2,0,,1,1,12
+2,1983831,Premier League - 2026/2027,Leny Yoro,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,3,1,3,1,,0,1,12
+3,1983831,Premier League - 2026/2027,Harry Maguire,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,1,4,1,,0,3,12
+4,1983831,Premier League - 2026/2027,Lisandro Martínez,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,1,0,0,0,0,0,0,45,0,0,0,0,1,1,2,1,,0,0,12
+5,1983831,Premier League - 2026/2027,Youri Tielemans,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,82,0,0,1,1,1,0,1,0,,0,1,12
+6,1983831,Premier League - 2026/2027,Kobbie Mainoo,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,1,2,0,0,,0,2,12
+7,1983831,Premier League - 2026/2027,Amad Diallo,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,45,0,1,2,0,2,1,0,0,,2,0,12
+8,1983831,Premier League - 2026/2027,Bruno Fernandes,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,1,0,0,,0,2,12
+9,1983831,Premier League - 2026/2027,Patrick Dorgu,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,69,0,1,0,0,0,0,1,0,,0,0,12
+10,1983831,Premier League - 2026/2027,Joshua Zirkzee,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,62,0,1,1,2,0,2,0,1,,0,0,12
+11,1983831,Premier League - 2026/2027,Matheus Cunha,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,62,1,1,0,0,1,0,0,,0,1,12
+12,1983831,Premier League - 2026/2027,Bryan Mbeumo,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,45,0,6,0,1,0,0,0,,2,0,12
+13,1983831,Premier League - 2026/2027,Luke Shaw,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,45,0,0,0,1,0,2,0,,0,0,12
+14,1983831,Premier League - 2026/2027,Shea Lacey,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,69,2,0,0,0,0,0,0,,0,0,12
+15,1983831,Premier League - 2026/2027,Mason Mount,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,82,0,0,0,0,0,0,0,,0,0,12
+16,1983831,Premier League - 2026/2027,Andrey Santos,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983831,Premier League - 2026/2027,Noussair Mazraoui,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983831,Premier League - 2026/2027,Matthijs de Ligt,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983831,Premier League - 2026/2027,Karl Darlow,28-Nov-26,Manchester United,2026-11-29,Brentford,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983831,Premier League - 2026/2027,Caoimhín Kelleher,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,10,12
+1,1983831,Premier League - 2026/2027,Michael Kayode,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,2,2,,0,1,12
+2,1983831,Premier League - 2026/2027,Sepp van den Berg,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2,3,1,3,,0,0,12
+3,1983831,Premier League - 2026/2027,Kristoffer Ajer,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,3,5,1,,0,1,12
+4,1983831,Premier League - 2026/2027,Keane Lewis-Potter,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,2,1,1,,0,1,12
+5,1983831,Premier League - 2026/2027,Vitaly Janelt,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,2,1,,2,2,12
+6,1983831,Premier League - 2026/2027,Mamadou Sangaré,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,0,1,,0,1,12
+7,1983831,Premier League - 2026/2027,Dango Ouattara,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,1,86,0,0,3,3,2,0,2,0,,1,0,12
+8,1983831,Premier League - 2026/2027,Mikkel Damsgaard,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,69,0,0,2,0,2,2,0,1,,1,3,12
+9,1983831,Premier League - 2026/2027,Jaidon Anthony,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,86,0,0,0,1,0,1,1,0,,0,0,12
+10,1983831,Premier League - 2026/2027,Callum Wilson,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,2,0,0,0,0,0,0,0,0,0,52,0,2,0,0,0,1,0,0,,0,0,12
+11,1983831,Premier League - 2026/2027,Mathias Jensen,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,69,0,0,0,0,0,0,0,,0,1,12
+12,1983831,Premier League - 2026/2027,Kevin Schade,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,1,0,0,0,0,0,0,0,0,0,0,52,1,0,0,0,0,0,0,,0,0,12
+13,1983831,Premier League - 2026/2027,Fábio Carvalho,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,1,0,0,0,0,0,0,0,86,0,0,0,1,0,0,0,,0,0,12
+14,1983831,Premier League - 2026/2027,El Hadji Malick Diouf,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,86,0,0,0,0,0,0,0,,0,0,12
+15,1983831,Premier League - 2026/2027,Jannik Schuster,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983831,Premier League - 2026/2027,Hákon Valdimarsson,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983831,Premier League - 2026/2027,Benjamin Fredrick,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983831,Premier League - 2026/2027,Josh Dasilva,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983831,Premier League - 2026/2027,Gustavo Nunes,28-Nov-26,Brentford,2026-11-29,Manchester United,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983830,Premier League - 2026/2027,James Trafford,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,0,3,12
+1,1983830,Premier League - 2026/2027,Tarik Muharemovic,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,14,0,,0,2,12
+2,1983830,Premier League - 2026/2027,Nico Elvedi,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,17,1,,0,0,12
+3,1983830,Premier League - 2026/2027,James Justin,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0,1,0,,0,2,12
+4,1983830,Premier League - 2026/2027,Jayden Bogle,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,1,0,0,0,0,0,0,0,0,1,0,2,2,0,1,0,,0,1,12
+5,1983830,Premier League - 2026/2027,Gabriel Gudmundsson,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,1,0,0,0,0,0,0,0,0,82,0,0,3,2,1,0,1,0,,0,0,12
+6,1983830,Premier League - 2026/2027,Ao Tanaka,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,69,0,0,0,2,2,0,1,1,,0,1,12
+7,1983830,Premier League - 2026/2027,Ethan Ampadu,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,2,0,,0,2,12
+8,1983830,Premier League - 2026/2027,Noah Okafor,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,69,0,1,2,2,1,0,0,0,,1,1,12
+9,1983830,Premier League - 2026/2027,Sean Longstaff,28-Nov-26,Leeds,2026-11-29,Coventry,Home,2,1,0,0,0,0,0,0,0,1,69,0,2,1,0,4,0,1,0,,2,1,12
+10,1983830,Premier League - 2026/2027,Dominic Calvert-Lewin,28-Nov-26,Leeds,2026-11-29,Coventry,Home,1,0,0,0,0,0,0,0,0,0,76,0,2,2,1,0,0,1,0,,0,0,12
+11,1983830,Premier League - 2026/2027,Melvin Bard,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,82,0,0,0,1,1,0,1,,0,0,12
+12,1983830,Premier League - 2026/2027,Anton Stach,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,69,0,1,0,2,0,2,0,,1,0,12
+13,1983830,Premier League - 2026/2027,Lukas Nmecha,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,76,0,0,1,0,0,0,0,,0,0,12
+14,1983830,Premier League - 2026/2027,Brenden Aaronson,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,69,0,1,0,0,0,0,0,,0,0,12
+15,1983830,Premier League - 2026/2027,Harry Wilson,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,69,0,1,0,1,0,0,0,,1,0,12
+16,1983830,Premier League - 2026/2027,Michael Zetterer,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983830,Premier League - 2026/2027,Jaka Bijol,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983830,Premier League - 2026/2027,Daniel James,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983830,Premier League - 2026/2027,Joe Rodon,28-Nov-26,Leeds,2026-11-29,Coventry,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983830,Premier League - 2026/2027,Carl Rushworth,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,3,0,6,12
+1,1983830,Premier League - 2026/2027,Ethan Pinnock,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,6,0,,0,0,12
+2,1983830,Premier League - 2026/2027,Bobby Thomas,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,5,1,,0,2,12
+3,1983830,Premier League - 2026/2027,Stephen Mfuni,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,3,0,5,2,,0,2,12
+4,1983830,Premier League - 2026/2027,Milan van Ewijk,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,4,1,1,0,,0,3,12
+5,1983830,Premier League - 2026/2027,Jay Dasilva,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,2,2,5,0,,0,0,12
+6,1983830,Premier League - 2026/2027,Gustavo Hamer,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,76,0,0,1,0,2,0,0,0,,0,8,12
+7,1983830,Premier League - 2026/2027,Frank Onyeka,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,62,0,0,0,0,2,1,3,1,,0,1,12
+8,1983830,Premier League - 2026/2027,Tatsuhiro Sakamoto,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,63,0,0,0,0,2,1,0,1,,0,1,12
+9,1983830,Premier League - 2026/2027,Jack Rudoni,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,62,0,0,1,2,0,0,2,0,,0,2,12
+10,1983830,Premier League - 2026/2027,Sidiki Cherif,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,62,0,0,0,0,0,0,0,1,,0,0,12
+11,1983830,Premier League - 2026/2027,Victor Torp,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,0,0,0,,0,0,12
+12,1983830,Premier League - 2026/2027,Brandon Thomas-Asante,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,63,1,0,0,0,0,0,0,,0,0,12
+13,1983830,Premier League - 2026/2027,Matt Grimes,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,62,0,1,0,0,0,0,0,,1,1,12
+14,1983830,Premier League - 2026/2027,Ellis Simms,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,62,0,0,0,0,0,1,0,,0,0,12
+15,1983830,Premier League - 2026/2027,Yann Gboho,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,62,1,0,4,1,0,0,0,,0,0,12
+16,1983830,Premier League - 2026/2027,Joël Latibeaudiere,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983830,Premier League - 2026/2027,Kaine Kesler-Hayden,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983830,Premier League - 2026/2027,Dan Bentley,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983830,Premier League - 2026/2027,Ephron Mason-Clark,28-Nov-26,Coventry,2026-11-29,Leeds,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983829,Premier League - 2026/2027,Christian Walton,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,6,0,11,12
+1,1983829,Premier League - 2026/2027,Abdoul Ouattara,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,,0,1,12
+2,1983829,Premier League - 2026/2027,Issa Diop,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,5,0,,0,1,12
+3,1983829,Premier League - 2026/2027,Dara O'Shea,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,6,2,,0,2,12
+4,1983829,Premier League - 2026/2027,Leif Davis,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,4,1,3,2,,1,4,12
+5,1983829,Premier League - 2026/2027,Exequiel Palacios,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,67,0,0,0,1,1,3,0,0,,0,0,12
+6,1983829,Premier League - 2026/2027,Sasa Lukic,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,3,0,0,1,,0,4,12
+7,1983829,Premier League - 2026/2027,Abdul Fatawu Issahaku,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,3,0,1,0,,2,2,12
+8,1983829,Premier League - 2026/2027,Julio Enciso,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,1,0,0,0,0,0,0,0,0,0,0,3,1,3,0,1,0,0,,1,1,12
+9,1983829,Premier League - 2026/2027,Jack Clarke,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,73,0,0,3,0,2,1,0,0,,0,0,12
+10,1983829,Premier League - 2026/2027,Emersonn,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,1,0,0,1,0,0,0,0,0,0,73,0,1,0,0,3,0,0,0,,0,0,12
+11,1983829,Premier League - 2026/2027,Zian Flemming,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,73,0,0,0,0,0,0,0,,0,0,12
+12,1983829,Premier League - 2026/2027,Florentino,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,67,0,1,0,2,1,1,1,,0,1,12
+13,1983829,Premier League - 2026/2027,Jaden Philogene,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,73,0,0,2,1,0,1,0,,0,0,12
+14,1983829,Premier League - 2026/2027,Daizen Maeda,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+15,1983829,Premier League - 2026/2027,Azor Matusiwa,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983829,Premier League - 2026/2027,Kjell Scherpen,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983829,Premier League - 2026/2027,Jacob Greaves,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983829,Premier League - 2026/2027,Darnell Furlong,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983829,Premier League - 2026/2027,Chuba Akpom,28-Nov-26,Ipswich,2026-11-29,Aston Villa,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983829,Premier League - 2026/2027,Zion Suzuki,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,7,12
+1,1983829,Premier League - 2026/2027,Taylor Harwood-Bellis,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,67,0,0,1,0,1,0,0,0,,0,4,12
+2,1983829,Premier League - 2026/2027,Pau Torres,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,0,4,0,,0,2,12
+3,1983829,Premier League - 2026/2027,Victor Lindelöf,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,3,,0,4,12
+4,1983829,Premier League - 2026/2027,Ian Maatsen,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,7,1,1,0,,1,0,12
+5,1983829,Premier League - 2026/2027,João Gomes,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,1,0,0,1,0,0,0,0,0,0,77,0,1,1,0,4,0,1,0,,0,0,12
+6,1983829,Premier League - 2026/2027,Boubacar Kamara,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,3,1,6,0,,0,4,12
+7,1983829,Premier League - 2026/2027,Alysson,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,1,0,0,1,0,0,0,0,0,0,67,0,1,1,2,1,0,0,0,,0,0,12
+8,1983829,Premier League - 2026/2027,John McGinn,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,1,0,0,0,0,0,0,77,0,1,6,0,1,0,0,0,,6,0,12
+9,1983829,Premier League - 2026/2027,Johan Manzambi,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,1,0,0,1,2,4,7,0,1,0,,0,0,12
+10,1983829,Premier League - 2026/2027,Nicolas Jackson,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,82,0,2,1,4,1,0,1,0,,0,0,12
+11,1983829,Premier League - 2026/2027,Ibrahim Mbaye,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,67,0,1,2,0,0,0,0,,0,0,12
+12,1983829,Premier League - 2026/2027,Leon Goretzka,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,77,0,0,0,0,0,0,0,,0,1,12
+13,1983829,Premier League - 2026/2027,Brian Madjo,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,82,0,0,0,0,0,0,0,,0,0,12
+14,1983829,Premier League - 2026/2027,Matty Cash,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,1,0,0,0,0,0,0,0,67,0,0,0,1,0,2,0,,0,0,12
+15,1983829,Premier League - 2026/2027,Ross Barkley,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,77,0,1,0,0,0,1,0,,0,1,12
+16,1983829,Premier League - 2026/2027,Emiliano Buendía,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983829,Premier League - 2026/2027,Marco Bizot,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983829,Premier League - 2026/2027,Tyrone Mings,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983829,Premier League - 2026/2027,George Hemmings,28-Nov-26,Aston Villa,2026-11-29,Ipswich,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983833,Premier League - 2026/2027,Matz Sels,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,9,12
+1,1983833,Premier League - 2026/2027,Murillo,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,1,6,1,,0,4,12
+2,1983833,Premier League - 2026/2027,Jair Cunha,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,4,0,3,1,,0,6,12
+3,1983833,Premier League - 2026/2027,Nikola Milenkovic,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,,0,2,12
+4,1983833,Premier League - 2026/2027,Daniel Muñoz,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,1,0,,1,0,12
+5,1983833,Premier League - 2026/2027,Neco Williams,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,4,0,,0,0,12
+6,1983833,Premier League - 2026/2027,Xaver Schlager,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,1,0,0,0,0,0,0,0,0,83,0,0,1,0,2,0,0,0,,0,0,12
+7,1983833,Premier League - 2026/2027,James McAtee,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,92,0,2,0,1,6,0,0,0,,0,3,12
+8,1983833,Premier League - 2026/2027,Igor Jesus,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,1,0,0,0,0,0,0,0,0,0,71,0,1,0,1,2,0,3,0,,0,1,12
+9,1983833,Premier League - 2026/2027,Morgan Gibbs-White,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,2,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,1,1,0,,0,2,12
+10,1983833,Premier League - 2026/2027,Liam Delap,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,1,0,0,0,0,0,0,83,0,1,1,2,2,0,0,0,,0,0,12
+11,1983833,Premier League - 2026/2027,Chris Wood,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,1,0,,0,0,12
+12,1983833,Premier League - 2026/2027,Dan Ndoye,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,71,0,0,0,0,1,2,1,,0,0,12
+13,1983833,Premier League - 2026/2027,Ryan Yates,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,92,0,0,0,0,0,0,0,,0,0,12
+14,1983833,Premier League - 2026/2027,Ibrahim Sangaré,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,1,0,0,0,0,0,0,0,83,0,0,0,0,0,1,0,,0,0,12
+15,1983833,Premier League - 2026/2027,John Victor,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983833,Premier League - 2026/2027,Arnaud Kalimuendo,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983833,Premier League - 2026/2027,Luca Netz,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983833,Premier League - 2026/2027,Callum Hudson-Odoi,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983833,Premier League - 2026/2027,Ousmane Diomande,27-Nov-26,Nottingham Forest,2026-11-29,Chelsea,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983833,Premier League - 2026/2027,Emiliano Martínez,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,4,0,6,12
+1,1983833,Premier League - 2026/2027,Josh Acheampong,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,84,0,0,1,3,3,2,2,1,,0,0,12
+2,1983833,Premier League - 2026/2027,Moisés Caicedo,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,4,3,1,0,,0,6,12
+3,1983833,Premier League - 2026/2027,Wesley Fofana,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,1,0,0,1,0,0,0,55,0,0,0,0,1,1,2,0,,0,1,12
+4,1983833,Premier League - 2026/2027,Pep Chavarría,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,2,0,,0,3,12
+5,1983833,Premier League - 2026/2027,Roméo Lavia,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,1,,0,1,12
+6,1983833,Premier League - 2026/2027,Jordan Henderson,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,1,0,0,0,0,0,0,84,0,0,1,0,1,0,2,0,,2,0,12
+7,1983833,Premier League - 2026/2027,Pedro Neto,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,1,0,0,0,0,0,1,0,0,0,2,6,1,0,0,0,,2,3,12
+8,1983833,Premier League - 2026/2027,Cole Palmer,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,0,,0,1,12
+9,1983833,Premier League - 2026/2027,Morgan Rogers,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,,0,1,12
+10,1983833,Premier League - 2026/2027,Danny Welbeck,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,45,0,0,0,1,0,0,0,0,,0,0,12
+11,1983833,Premier League - 2026/2027,Marco Palestra,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,84,0,0,0,0,0,0,0,,0,1,12
+12,1983833,Premier League - 2026/2027,Emmanuel Emegha,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,2,0,0,0,0,0,0,0,0,0,0,45,2,0,0,0,0,0,0,,0,0,12
+13,1983833,Premier League - 2026/2027,Geovany Quenda,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,84,1,0,0,0,0,0,0,,0,0,12
+14,1983833,Premier League - 2026/2027,Levi Colwill,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,55,0,0,0,1,0,1,0,,0,2,12
+15,1983833,Premier League - 2026/2027,Valentín Barco,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983833,Premier League - 2026/2027,Mike Penders,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983833,Premier League - 2026/2027,Malo Gusto,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983833,Premier League - 2026/2027,Estêvão,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983833,Premier League - 2026/2027,Mahdi Nicoll-Jazuli,27-Nov-26,Chelsea,2026-11-29,Nottingham Forest,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983827,Premier League - 2026/2027,Jordan Pickford,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,12,12
+1,1983827,Premier League - 2026/2027,Jake O'Brien,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,0,8,0,,0,2,12
+2,1983827,Premier League - 2026/2027,Michael Keane,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,2,,0,1,12
+3,1983827,Premier League - 2026/2027,Jarrad Branthwaite,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,9,1,,0,0,12
+4,1983827,Premier League - 2026/2027,Vitalii Mykolenko,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,1,0,0,0,0,0,0,0,0,0,2,0,4,2,4,0,,0,2,12
+5,1983827,Premier League - 2026/2027,James Garner,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,0,0,0,,1,0,12
+6,1983827,Premier League - 2026/2027,Hayden Hackney,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,72,0,0,0,1,4,1,0,1,,1,0,12
+7,1983827,Premier League - 2026/2027,Tyler Dibling,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,73,0,0,1,0,3,0,1,1,,0,0,12
+8,1983827,Premier League - 2026/2027,Kiernan Dewsbury-Hall,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,88,0,1,1,1,4,0,1,0,,0,1,12
+9,1983827,Premier League - 2026/2027,Jack Grealish,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,1,0,0,0,0,0,0,88,0,0,3,1,3,0,0,1,,0,0,12
+10,1983827,Premier League - 2026/2027,Thierno Barry,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,92,0,0,0,0,0,0,1,0,,0,1,12
+11,1983827,Premier League - 2026/2027,Tyrique George,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,73,0,0,1,1,0,0,0,,0,1,12
+12,1983827,Premier League - 2026/2027,Harrison Armstrong,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,72,0,0,0,0,1,0,0,,0,1,12
+13,1983827,Premier League - 2026/2027,Brennan Johnson,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,88,1,0,0,0,1,0,0,,0,0,12
+14,1983827,Premier League - 2026/2027,Charly Alcaraz,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,88,0,0,0,0,0,0,0,,0,0,12
+15,1983827,Premier League - 2026/2027,Merlin Röhl,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,92,0,0,0,0,0,0,0,,0,0,12
+16,1983827,Premier League - 2026/2027,Mark Travers,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983827,Premier League - 2026/2027,Ainsley Maitland-Niles,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983827,Premier League - 2026/2027,Tom King,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983827,Premier League - 2026/2027,Braiden Graham,29-Nov-26,Everton,2026-11-30,Liverpool,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983827,Premier League - 2026/2027,Alisson Becker,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,3,0,2,12
+1,1983827,Premier League - 2026/2027,Jeremie Frimpong,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,1,0,73,0,0,3,0,1,2,2,0,,2,0,12
+2,1983827,Premier League - 2026/2027,Jérémy Jacquet,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,7,2,,0,3,12
+3,1983827,Premier League - 2026/2027,Virgil van Dijk,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,11,0,,0,4,12
+4,1983827,Premier League - 2026/2027,Milos Kerkez,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,5,1,1,0,,1,3,12
+5,1983827,Premier League - 2026/2027,Alexis Mac Allister,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,3,1,,0,1,12
+6,1983827,Premier League - 2026/2027,Dominik Szoboszlai,29-Nov-26,Liverpool,2026-11-30,Everton,Away,1,0,0,0,0,0,0,0,0,1,0,0,1,5,0,1,0,2,0,,4,2,12
+7,1983827,Premier League - 2026/2027,Rio Ngumoha,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,58,0,0,1,0,0,0,0,0,,0,0,12
+8,1983827,Premier League - 2026/2027,Florian Wirtz,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,88,0,2,4,0,1,3,0,0,,0,2,12
+9,1983827,Premier League - 2026/2027,Bradley Barcola,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,73,0,0,1,2,3,1,0,0,,0,2,12
+10,1983827,Premier League - 2026/2027,Alexander Isak,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,1,1,,0,0,12
+11,1983827,Premier League - 2026/2027,Ronald Araujo,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,73,0,1,0,0,0,1,0,,0,1,12
+12,1983827,Premier League - 2026/2027,Lewis Koumas,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,88,0,0,0,0,0,0,0,,0,0,12
+13,1983827,Premier League - 2026/2027,Trey Nyoni,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,1,0,0,0,0,0,0,0,58,0,0,1,3,1,0,0,,0,4,12
+14,1983827,Premier League - 2026/2027,Víctor Muñoz,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,73,0,0,0,0,0,0,0,,0,1,12
+15,1983827,Premier League - 2026/2027,Giorgi Mamardashvili,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983827,Premier League - 2026/2027,Kostas Tsimikas,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983827,Premier League - 2026/2027,Federico Chiesa,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983827,Premier League - 2026/2027,Joe Gomez,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983827,Premier League - 2026/2027,James McConnell,29-Nov-26,Liverpool,2026-11-30,Everton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983828,Premier League - 2026/2027,Bernd Leno,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,4,0,7,12
+1,1983828,Premier League - 2026/2027,Kenny Tete,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,2,1,9,0,,0,0,12
+2,1983828,Premier League - 2026/2027,David Affengruber,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,,0,1,12
+3,1983828,Premier League - 2026/2027,Calvin Bassey,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,3,0,6,1,,0,2,12
+4,1983828,Premier League - 2026/2027,Ryan Sessegnon,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,1,0,0,0,0,0,0,59,0,0,1,0,0,0,4,0,,2,0,12
+5,1983828,Premier League - 2026/2027,Sander Berge,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,2,0,,0,1,12
+6,1983828,Premier League - 2026/2027,Shea Charles,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,1,0,0,0,0,0,0,78,0,0,0,1,2,0,3,1,,0,2,12
+7,1983828,Premier League - 2026/2027,Gonzalo García,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,59,0,0,0,0,0,0,1,0,,0,0,12
+8,1983828,Premier League - 2026/2027,Josh King,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,1,0,1,0,,0,0,12
+9,1983828,Premier League - 2026/2027,Alex Iwobi,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,74,0,0,0,1,1,1,0,0,,0,2,12
+10,1983828,Premier League - 2026/2027,Rodrigo Muniz,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,2,0,,0,0,12
+11,1983828,Premier League - 2026/2027,Timothy Castagne,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0,0,1,0,,0,0,12
+12,1983828,Premier League - 2026/2027,Hugo Larsson,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,59,0,0,0,0,0,0,0,,1,0,12
+13,1983828,Premier League - 2026/2027,Antonee Robinson,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,59,0,1,0,0,0,2,0,,1,1,12
+14,1983828,Premier League - 2026/2027,Tom Cairney,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,78,0,1,0,0,0,0,0,,2,1,12
+15,1983828,Premier League - 2026/2027,César Palacios,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,74,0,0,1,0,0,0,0,,0,0,12
+16,1983828,Premier League - 2026/2027,Jorge Cuenca,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983828,Premier League - 2026/2027,Kevin,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983828,Premier League - 2026/2027,Manuel Ángel,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983828,Premier League - 2026/2027,Dino Kaiser,29-Nov-26,Fulham,2026-11-30,Bournemouth,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983828,Premier League - 2026/2027,Djordje Petrovic,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,8,12
+1,1983828,Premier League - 2026/2027,Adam Smith,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,2,1,0,0,,0,0,12
+2,1983828,Premier League - 2026/2027,António Silva,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3,2,6,0,,0,5,12
+3,1983828,Premier League - 2026/2027,James Hill,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,6,6,1,,0,5,12
+4,1983828,Premier League - 2026/2027,Adrien Truffert,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,2,4,1,,1,2,12
+5,1983828,Premier League - 2026/2027,Tyler Adams,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,1,3,0,,0,2,12
+6,1983828,Premier League - 2026/2027,Ryan Christie,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,59,0,0,1,0,1,0,0,0,,0,4,12
+7,1983828,Premier League - 2026/2027,Rayan,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,76,0,0,0,2,1,2,0,0,,0,0,12
+8,1983828,Premier League - 2026/2027,Junior Kroupi,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,1,0,0,0,0,0,0,59,0,1,0,0,0,0,0,0,,0,0,12
+9,1983828,Premier League - 2026/2027,Marcus Tavernier,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,1,0,0,0,0,0,0,0,0,1,0,0,2,2,1,1,0,1,0,,1,0,12
+10,1983828,Premier League - 2026/2027,Evanilson,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,84,0,0,2,0,1,0,0,0,,0,0,12
+11,1983828,Premier League - 2026/2027,Bafodé Diakité,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,0,1,0,,0,0,12
+12,1983828,Premier League - 2026/2027,Justin Kluivert,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,1,0,0,0,1,0,0,0,0,0,0,59,1,1,1,1,0,0,0,,0,0,12
+13,1983828,Premier League - 2026/2027,Alex Scott,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,59,1,1,1,1,0,3,1,,0,3,12
+14,1983828,Premier League - 2026/2027,David Brooks,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,0,1,0,,0,0,12
+15,1983828,Premier League - 2026/2027,Álvaro Rodríguez,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,84,0,0,0,0,0,0,0,,0,0,12
+16,1983828,Premier League - 2026/2027,Julio Soler,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983828,Premier League - 2026/2027,Michele Di Gregorio,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983828,Premier League - 2026/2027,Amine Adli,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983828,Premier League - 2026/2027,Lewis Cook,29-Nov-26,Bournemouth,2026-11-30,Fulham,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983825,Premier League - 2026/2027,Bart Verbruggen,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,13,12
+1,1983825,Premier League - 2026/2027,Ferdi Kadıoğlu,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,66,0,0,2,0,2,0,3,0,,0,0,12
+2,1983825,Premier League - 2026/2027,Michael Svoboda,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,0,,0,0,12
+3,1983825,Premier League - 2026/2027,Luka Vuskovic,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,43,0,0,0,0,0,0,2,0,,0,2,12
+4,1983825,Premier League - 2026/2027,Olivier Boscagli,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,1,0,0,0,0,0,0,45,0,0,0,0,0,0,2,0,,0,2,12
+5,1983825,Premier League - 2026/2027,Pascal Groß,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0,0,1,0,,1,5,12
+6,1983825,Premier League - 2026/2027,Chema Andrés,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,1,0,1,,0,1,12
+7,1983825,Premier League - 2026/2027,Diego Gómez,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,66,0,1,3,0,3,1,2,0,,0,1,12
+8,1983825,Premier League - 2026/2027,Yasin Ayari,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,4,2,0,0,0,0,,0,0,12
+9,1983825,Premier League - 2026/2027,Maxim De Cuyper,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,,4,5,12
+10,1983825,Premier League - 2026/2027,Georginio Rutter,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,2,0,0,0,,0,0,12
+11,1983825,Premier League - 2026/2027,Yankuba Minteh,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,66,1,0,3,1,0,0,0,,0,0,12
+12,1983825,Premier League - 2026/2027,Ibrahim Osman,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,77,0,0,0,0,0,0,0,,1,0,12
+13,1983825,Premier League - 2026/2027,Charalampos Kostoulas,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,1,0,0,0,0,0,0,0,66,0,1,1,1,0,0,0,,0,0,12
+14,1983825,Premier League - 2026/2027,Mats Wieffer,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,77,77,0,1,0,0,1,0,0,,0,2,12
+15,1983825,Premier League - 2026/2027,Pascal Struijk,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,1,0,0,0,0,0,0,0,43,0,1,0,0,0,1,0,,0,1,12
+16,1983825,Premier League - 2026/2027,Jaouen Hadjam,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983825,Premier League - 2026/2027,Jason Steele,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983825,Premier League - 2026/2027,Femi Azeez,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983825,Premier League - 2026/2027,Jack Hinshelwood,29-Nov-26,Brighton,2026-11-30,Newcastle,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983825,Premier League - 2026/2027,Lukás Hornícek,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,8,0,1,12
+1,1983825,Premier League - 2026/2027,Tino Livramento,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,83,0,0,0,1,0,1,5,0,,0,1,12
+2,1983825,Premier League - 2026/2027,Malick Thiaw,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,10,1,,0,2,12
+3,1983825,Premier League - 2026/2027,Dan Burn,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,5,1,,0,2,12
+4,1983825,Premier League - 2026/2027,Lewis Hall,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,1,4,4,,2,2,12
+5,1983825,Premier League - 2026/2027,Jacob Ramsey,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,1,0,0,0,0,0,0,83,0,0,0,1,6,1,3,0,,0,2,12
+6,1983825,Premier League - 2026/2027,Lewis Miley,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,2,4,0,,0,2,12
+7,1983825,Premier League - 2026/2027,Anthony Elanga,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,3,0,1,0,,0,0,12
+8,1983825,Premier League - 2026/2027,Joe Willock,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,70,0,0,0,1,1,2,0,0,,0,0,12
+9,1983825,Premier League - 2026/2027,Harvey Barnes,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,0,0,12
+10,1983825,Premier League - 2026/2027,William Osula,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,66,0,0,0,0,0,0,0,1,,0,0,12
+11,1983825,Premier League - 2026/2027,Amar Dedic,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,2,0,,0,0,12
+12,1983825,Premier League - 2026/2027,Yoane Wissa,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,1,0,0,0,0,0,0,0,66,0,0,0,2,0,0,0,,0,0,12
+13,1983825,Premier League - 2026/2027,Aladji Bamba,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,0,0,,0,0,12
+14,1983825,Premier League - 2026/2027,Jacob Murphy,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,70,0,0,0,1,1,1,0,,0,0,12
+15,1983825,Premier League - 2026/2027,Sven Botman,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983825,Premier League - 2026/2027,Nico González,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983825,Premier League - 2026/2027,Fabian Schär,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983825,Premier League - 2026/2027,Nick Pope,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983825,Premier League - 2026/2027,Bazoumana Touré,29-Nov-26,Newcastle,2026-11-30,Brighton,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983826,Premier League - 2026/2027,Dean Henderson,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,3,12
+1,1983826,Premier League - 2026/2027,Óscar Mingueza,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,70,0,0,0,1,5,0,4,0,,0,1,12
+2,1983826,Premier League - 2026/2027,Axel Disasi,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,1,1,,0,1,12
+3,1983826,Premier League - 2026/2027,Chris Richards,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,9,1,,0,7,12
+4,1983826,Premier League - 2026/2027,Tyrick Mitchell,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,4,0,1,,0,2,12
+5,1983826,Premier League - 2026/2027,Jefferson Lerma,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,45,0,0,0,1,0,1,1,0,,0,0,12
+6,1983826,Premier League - 2026/2027,Adam Wharton,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,3,3,0,0,,1,10,12
+7,1983826,Premier League - 2026/2027,Dwight McNeil,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,71,0,0,0,0,2,0,2,0,,0,0,12
+8,1983826,Premier League - 2026/2027,Daichi Kamada,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,71,0,0,1,0,1,1,0,0,,1,1,12
+9,1983826,Premier League - 2026/2027,Evann Guessand,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,81,0,0,1,0,2,0,0,0,,1,0,12
+10,1983826,Premier League - 2026/2027,Jørgen Strand Larsen,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,,0,0,12
+11,1983826,Premier League - 2026/2027,Darío Osorio,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,71,1,0,0,0,0,0,0,,0,2,12
+12,1983826,Premier League - 2026/2027,Anan Khalaili,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,1,0,0,0,0,0,0,0,70,0,0,0,2,0,0,0,,0,2,12
+13,1983826,Premier League - 2026/2027,Quinten Timber,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,1,0,0,0,0,0,0,0,0,0,45,0,2,2,3,0,1,0,,0,1,12
+14,1983826,Premier League - 2026/2027,Zavier Gozo,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,81,1,0,0,0,0,0,0,,0,0,12
+15,1983826,Premier League - 2026/2027,Eddie Nketiah,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,71,0,0,0,0,0,0,0,,0,0,12
+16,1983826,Premier League - 2026/2027,Walter Benítez,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983826,Premier League - 2026/2027,Will Hughes,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983826,Premier League - 2026/2027,Ben Chilwell,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983826,Premier League - 2026/2027,Jaydee Canvot,29-Nov-26,Crystal Palace,2026-11-30,Hull,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983826,Premier League - 2026/2027,Konstantinos Tzolakis,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,4,0,2,0,7,12
+1,1983826,Premier League - 2026/2027,Brooke Norton-Cuffy,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,3,2,3,0,,1,3,12
+2,1983826,Premier League - 2026/2027,John Egan,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,2,5,1,,0,2,12
+3,1983826,Premier League - 2026/2027,Semi Ajayi,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,5,0,,0,4,12
+4,1983826,Premier League - 2026/2027,Nobel Mendy,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,6,0,,0,2,12
+5,1983826,Premier League - 2026/2027,Elliot Stroud,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,2,2,0,,0,1,12
+6,1983826,Premier League - 2026/2027,Mohamed Belloumi,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,83,0,1,2,0,1,1,0,0,,0,5,12
+7,1983826,Premier League - 2026/2027,Lucas Gourna-Douath,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,1,0,0,0,,0,2,12
+8,1983826,Premier League - 2026/2027,Regan Slater,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,1,0,0,0,0,0,0,0,0,0,86,0,1,1,0,2,1,1,0,,1,1,12
+9,1983826,Premier League - 2026/2027,Sorba Thomas,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,1,0,0,1,0,0,0,0,0,0,76,0,1,1,0,0,0,0,0,,0,0,12
+10,1983826,Premier League - 2026/2027,Oliver McBurnie,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,1,0,0,0,0,0,0,0,0,1,83,0,1,1,1,1,0,0,0,,0,1,12
+11,1983826,Premier League - 2026/2027,Mohamed-Ali Cho,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,0,0,,0,0,12
+12,1983826,Premier League - 2026/2027,Ilyas Ansah,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,0,0,,0,0,12
+13,1983826,Premier League - 2026/2027,Christos Mouzakitis,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,86,0,0,0,0,0,0,0,,0,1,12
+14,1983826,Premier League - 2026/2027,Ryan Giles,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,0,1,0,,0,0,12
+15,1983826,Premier League - 2026/2027,Matt Crooks,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,0,0,0,1,0,0,,0,0,12
+16,1983826,Premier League - 2026/2027,Jack Butland,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983826,Premier League - 2026/2027,Paddy McNair,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983826,Premier League - 2026/2027,Lucas Herrington,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983826,Premier League - 2026/2027,Jens Hjertø-Dahl,29-Nov-26,Hull,2026-11-30,Crystal Palace,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983824,Premier League - 2026/2027,David Raya,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,4,0,8,12
+1,1983824,Premier League - 2026/2027,Jurriën Timber,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,1,0,0,1,0,0,0,0,0,0,0,0,2,0,0,3,2,2,0,,0,0,12
+2,1983824,Premier League - 2026/2027,Gabriel Magalhães,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,,0,0,12
+3,1983824,Premier League - 2026/2027,Ezri Konsa,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,3,1,,0,2,12
+4,1983824,Premier League - 2026/2027,Riccardo Calafiori,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,1,0,0,0,0,0,0,45,0,0,1,0,1,2,0,0,,0,0,12
+5,1983824,Premier League - 2026/2027,Bruno Guimarães,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,1,0,0,0,0,0,0,0,0,1,2,0,2,2,3,0,,0,0,12
+6,1983824,Premier League - 2026/2027,Mikel Merino,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,1,0,1,0,0,0,0,0,0,57,0,0,1,0,1,1,0,0,,0,1,12
+7,1983824,Premier League - 2026/2027,Noni Madueke,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,1,0,0,79,0,1,2,2,1,0,1,0,,2,0,12
+8,1983824,Premier League - 2026/2027,Martin Ødegaard,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,1,0,0,0,57,0,0,0,1,1,0,1,0,,0,1,12
+9,1983824,Premier League - 2026/2027,Christos Tzolis,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,57,0,0,2,0,0,1,0,0,,2,0,12
+10,1983824,Premier League - 2026/2027,Kai Havertz,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,,0,0,12
+11,1983824,Premier League - 2026/2027,Piero Hincapié,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,45,0,0,0,4,0,0,0,,0,1,12
+12,1983824,Premier League - 2026/2027,Viktor Gyökeres,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,57,0,1,1,0,0,0,2,,0,0,12
+13,1983824,Premier League - 2026/2027,Myles Lewis-Skelly,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,57,0,1,0,2,0,0,0,,0,0,12
+14,1983824,Premier League - 2026/2027,Eberechi Eze,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,57,0,0,1,0,0,0,0,,0,0,12
+15,1983824,Premier League - 2026/2027,Max Dowman,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,79,0,0,0,0,0,0,0,,0,0,12
+16,1983824,Premier League - 2026/2027,William Saliba,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983824,Premier League - 2026/2027,Kepa Arrizabalaga,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983824,Premier League - 2026/2027,Cristhian Mosquera,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983824,Premier League - 2026/2027,Ben White,29-Nov-26,Arsenal,2026-11-30,Manchester City,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983824,Premier League - 2026/2027,Gianluigi Donnarumma,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,2,0,4,0,17,12
+1,1983824,Premier League - 2026/2027,Matheus Nunes,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,3,0,,1,5,12
+2,1983824,Premier League - 2026/2027,Abdukodir Khusanov,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,3,1,5,1,,0,0,12
+3,1983824,Premier League - 2026/2027,Marc Guéhi,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,3,2,4,1,,0,1,12
+4,1983824,Premier League - 2026/2027,Josko Gvardiol,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,2,3,1,,0,0,12
+5,1983824,Premier League - 2026/2027,Ayyoub Bouaddi,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,1,0,,0,1,12
+6,1983824,Premier League - 2026/2027,Elliot Anderson,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,3,0,,1,3,12
+7,1983824,Premier League - 2026/2027,Iliman Ndiaye,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,1,0,0,0,0,0,0,76,0,1,1,9,0,0,0,0,,1,0,12
+8,1983824,Premier League - 2026/2027,Enzo Fernández,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,1,0,0,1,0,0,0,1,0,0,66,0,1,1,0,0,0,0,0,,1,1,12
+9,1983824,Premier League - 2026/2027,Jérémy Doku,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,66,0,1,2,0,1,1,0,0,,0,0,12
+10,1983824,Premier League - 2026/2027,Erling Haaland,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,1,0,0,0,0,0,0,0,0,1,0,0,2,0,1,1,1,2,0,,0,0,12
+11,1983824,Premier League - 2026/2027,Mateo Kovacic,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,76,0,1,0,0,0,0,0,,0,0,12
+12,1983824,Premier League - 2026/2027,Nico O'Reilly,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,66,0,0,0,0,0,0,0,,0,1,12
+13,1983824,Premier League - 2026/2027,Phil Foden,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,66,0,2,0,0,0,0,0,,1,0,12
+14,1983824,Premier League - 2026/2027,Gerónimo Rulli,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+15,1983824,Premier League - 2026/2027,Vitor Reis,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983824,Premier League - 2026/2027,Rúben Dias,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983824,Premier League - 2026/2027,Rico Lewis,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983824,Premier League - 2026/2027,Allan,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983824,Premier League - 2026/2027,Floyd Samba,29-Nov-26,Manchester City,2026-11-30,Arsenal,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983835,Premier League - 2026/2027,Robin Roefs,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,8,12
+1,1983835,Premier League - 2026/2027,Thomas Meunier,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,1,0,0,,0,0,12
+2,1983835,Premier League - 2026/2027,Nordi Mukiele,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,1,3,0,,1,1,12
+3,1983835,Premier League - 2026/2027,Luke O'Nien,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,2,1,8,0,,0,1,12
+4,1983835,Premier League - 2026/2027,Reinildo Mandava,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,2,2,0,,0,3,12
+5,1983835,Premier League - 2026/2027,Noah Sadiki,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,81,0,0,0,1,2,1,1,0,,0,3,12
+6,1983835,Premier League - 2026/2027,Jules Ahoka,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,4,0,,0,0,12
+7,1983835,Premier League - 2026/2027,Trai Hume,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,3,1,4,0,,0,1,12
+8,1983835,Premier League - 2026/2027,Enzo Le Fée,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,1,0,0,0,0,0,0,68,0,0,0,0,1,0,0,0,,1,0,12
+9,1983835,Premier League - 2026/2027,Chemsdine Talbi,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,75,0,0,0,0,1,0,0,0,,0,0,12
+10,1983835,Premier League - 2026/2027,Wilson Isidor,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,75,0,0,0,0,1,0,1,0,,0,0,12
+11,1983835,Premier League - 2026/2027,Malick Fofana,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,75,0,0,0,0,0,0,0,,0,0,12
+12,1983835,Premier League - 2026/2027,Nilson Angulo,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,75,0,0,0,0,1,0,0,,0,0,12
+13,1983835,Premier League - 2026/2027,Chris Rigg,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,68,0,0,0,0,0,0,0,,0,2,12
+14,1983835,Premier League - 2026/2027,Jocelin Ta Bi,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,81,0,0,1,0,0,0,0,,0,0,12
+15,1983835,Premier League - 2026/2027,Dayann Méthalie,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+16,1983835,Premier League - 2026/2027,Melker Ellborg,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983835,Premier League - 2026/2027,Tymur Tutierov,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983835,Premier League - 2026/2027,Tom Proctor,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983835,Premier League - 2026/2027,Juan Angulo,29-Nov-26,Sunderland,2026-11-30,Tottenham,Home,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+0,1983835,Premier League - 2026/2027,Antonín Kinsky,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,4,12
+1,1983835,Premier League - 2026/2027,Archie Gray,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,1,5,0,,0,0,12
+2,1983835,Premier League - 2026/2027,Micky van de Ven,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,3,1,,0,0,12
+3,1983835,Premier League - 2026/2027,Jan Paul van Hecke,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,6,0,,0,10,12
+4,1983835,Premier League - 2026/2027,Andy Robertson,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,90,0,0,1,0,1,1,1,0,,0,0,12
+5,1983835,Premier League - 2026/2027,Sandro Tonali,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,90,0,1,3,0,1,0,2,1,,2,0,12
+6,1983835,Premier League - 2026/2027,Rodrigo Bentancur,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,3,0,,0,1,12
+7,1983835,Premier League - 2026/2027,Mohammed Kudus,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,75,0,0,0,1,1,0,0,0,,1,1,12
+8,1983835,Premier League - 2026/2027,James Maddison,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,2,0,0,0,0,0,0,0,0,1,70,0,2,0,0,0,0,2,0,,0,0,12
+9,1983835,Premier League - 2026/2027,Omar Marmoush,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,70,0,0,0,0,1,0,0,0,,0,0,12
+10,1983835,Premier League - 2026/2027,Dominic Solanke,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,,0,0,12
+11,1983835,Premier League - 2026/2027,Destiny Udogie,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,90,0,0,0,0,0,1,0,,0,0,12
+12,1983835,Premier League - 2026/2027,Mateus Fernandes,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,,0,0,12
+13,1983835,Premier League - 2026/2027,Dejan Kulusevski,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,75,0,0,0,0,0,0,0,,0,0,12
+14,1983835,Premier League - 2026/2027,Conor Gallagher,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,70,0,1,0,0,0,0,0,,1,0,12
+15,1983835,Premier League - 2026/2027,Luca Williams-Barnett,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,70,0,0,2,1,0,0,0,,0,0,12
+16,1983835,Premier League - 2026/2027,Marcos Senesi,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+17,1983835,Premier League - 2026/2027,Martin Dúbravka,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+18,1983835,Premier League - 2026/2027,Pedro Porro,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
+19,1983835,Premier League - 2026/2027,Ben Davies,29-Nov-26,Tottenham,2026-11-30,Sunderland,Away,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,12
