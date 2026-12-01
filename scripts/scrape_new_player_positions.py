@@ -22,8 +22,6 @@ import urllib.parse
 import urllib.request
 
 from playwright.sync_api import sync_playwright
-from camoufox.sync_api import Camoufox
-from camoufox import NewBrowser
 
 SITE = "https://futbol-fantasia.onrender.com"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -83,8 +81,7 @@ def club_of(name):
 
 def fetch(p, url, wait=6):
     """Load one page in a fresh browser; return (title, body text, links)."""
-    # b = NewBrowser(p, headless=True)
-    # b = p.chromium.launch(headless=True)
+    b = p.chromium.launch(headless=True)
     try:
         page = b.new_context(user_agent=UA).new_page()
         page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda r: r.abort())
@@ -166,8 +163,7 @@ def main():
     names = args.only or NAMES
 
     results = {}
-    # with sync_playwright() as p:
-    with Camoufox() as p:
+    with sync_playwright() as p:
         for i, n in enumerate(names, 1):
             club = club_of(n)
             info = {'club': club, 'whoscored_id': None, 'primary': None, 'positions': []}

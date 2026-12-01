@@ -14,8 +14,6 @@ import sys
 import time
 import re
 from patchright.sync_api import sync_playwright
-from camoufox.sync_api import Camoufox
-from camoufox import NewBrowser
 from init_db import DB_PATH
 import player_sync
 
@@ -417,8 +415,7 @@ def scrape_saves(page, match_id, home_team, away_team, home_players, away_player
         return False
 
 
-# def scrape_match(match_id, headless=True):
-def scrape_match(match_id, headless=False):
+def scrape_match(match_id, headless=True):
     """
     Scrape all player stats from a WhoScored match page.
     Returns (players_list, home_team, away_team, goals_home, goals_away).
@@ -434,10 +431,8 @@ def scrape_match(match_id, headless=False):
     goals_away = 0
     tab_failures = []  # track which tabs failed to load for end-of-run reporting
 
-    # with sync_playwright() as p:
-        # browser = NewBrowser(p, headless=headless)
-        # browser = p.chromium.launch(headless=headless)
-    with Camoufox(headless=headless) as browser:
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=headless)
         try:
             # No custom user_agent -- patchright's whole approach is to look
             # like a real, unmodified Chrome install; overriding the UA (the
@@ -445,10 +440,9 @@ def scrape_match(match_id, headless=False):
             # desktop browser) reintroduces a mismatch between the UA string
             # and the browser's real fingerprint, which is exactly the kind
             # of inconsistency bot-detection looks for.
-            # context = browser.new_context()
-            # page = context.new_page()
-            # page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
-            page = browser.new_page()
+            context = browser.new_context()
+            page = context.new_page()
+            page.route("**/*.{png,jpg,jpeg,gif,woff,woff2}", lambda route: route.abort())
 
             print("  Loading page...")
             if not goto_with_retry(page, url, timeout=60000, retries=2):
