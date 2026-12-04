@@ -133,7 +133,7 @@ def scrape_match_plain_playwright(match_id):
     # with sync_playwright() as p:
         # browser = NewBrowser(p, headless=True)
         # browser = p.chromium.launch(headless=True)
-    with Camoufox(headless=False) as browser:
+    with Camoufox(headless=True) as browser:
         try:
             # context = browser.new_context(user_agent=UA)
             # page = context.new_page()
