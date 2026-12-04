@@ -5919,8 +5919,29 @@ FOTMOB_TEAM_NAME_MAP = {
 }
 
 
+FOTMOB_USER_AGENT = 'futbol-fantasia/1.0 (private fantasy league)'
+_NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
+
+
+def fotmob_page_data(path):
+    """The structured data FotMob embeds in its own public pages (Next.js
+    __NEXT_DATA__ -> props.pageProps), fetched as a plain, honestly-labelled
+    page request. Since 2026-11-30 the /api/data/* JSON endpoints answer 401;
+    the public pages carry the same objects (fixtures.allMatches,
+    content.lineup) in the same shape. Raises if the page or the embedded
+    data is missing, so callers skip the pass rather than apply nothing."""
+    req = urllib.request.Request(f"https://www.fotmob.com{path}",
+                                 headers={'User-Agent': FOTMOB_USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        html = resp.read().decode('utf-8', 'ignore')
+    m = _NEXT_DATA_RE.search(html)
+    if not m:
+        raise ValueError(f"FotMob page {path} has no embedded page data")
+    return json.loads(m.group(1))['props']['pageProps']
+
+
 def fetch_fotmob_fixture_schedule():
-    """One request, the whole season: FotMob's league endpoint returns every
+    """One request, the whole season: FotMob's Premier League fixtures page carries every
     match's round (-> our gw_number), home/away clubs, and kickoff time in
     UTC. Raises on any failure (network, unexpected shape) rather than
     silently returning a partial list -- the caller should skip this sync
@@ -5929,12 +5950,7 @@ def fetch_fotmob_fixture_schedule():
     Unrecognized club names (FotMob renamed a club, or a name outside
     FOTMOB_TEAM_NAME_MAP) are skipped per-match rather than guessed at --
     reported back to the caller so a real rename can be added deliberately."""
-    req = urllib.request.Request(
-        f"https://www.fotmob.com/api/data/leagues?id={FOTMOB_LEAGUE_ID}",
-        headers={'User-Agent': 'Mozilla/5.0'}
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read())
+    data = fotmob_page_data(f"/leagues/{FOTMOB_LEAGUE_ID}/fixtures/premier-league")
 
     matches, unrecognized_clubs = [], set()
     for m in data['fixtures']['allMatches']:
@@ -6082,12 +6098,7 @@ def fetch_fotmob_match_lineup(fotmob_id):
     is_confirmed is False for a "predicted" lineup (or if the section is
     simply missing/errors) -- callers must never act on an unconfirmed one.
     """
-    req = urllib.request.Request(
-        f"https://www.fotmob.com/api/data/matchDetails?matchId={fotmob_id}",
-        headers={'User-Agent': 'Mozilla/5.0'}
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read())
+    data = fotmob_page_data(f"/match/{fotmob_id}")
 
     lineup = data.get('content', {}).get('lineup') or {}
     if not lineup or lineup.get('lineupType') == 'predicted':
