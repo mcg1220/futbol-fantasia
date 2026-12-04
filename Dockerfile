@@ -6,6 +6,12 @@ WORKDIR /app
 # Chromium's OS-level dependencies (fonts, codecs, etc.) below.
 RUN apt-get update && apt-get install -y --no-install-recommends \
     wget \
+    libgtk-3-0 \
+    libx11-xcb1 \
+    libasound2 \
+    libdbus-glib-1-2 \
+    libxt6 \
+    xvfb \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt .
@@ -19,6 +25,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # CDP Runtime.enable leak most bot-detection (including WhoScored's
 # Cloudflare challenge) uses to fingerprint automated Chromium.
 RUN patchright install --with-deps chromium
+RUN python -m camoufox fetch
 
 COPY . .
 RUN chmod +x entrypoint.sh

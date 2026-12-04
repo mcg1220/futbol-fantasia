@@ -422,7 +422,7 @@ def scrape_saves(page, match_id, home_team, away_team, home_players, away_player
 
 
 # def scrape_match(match_id, headless=True):
-def scrape_match(match_id, headless=False):
+def scrape_match(match_id, headless=True):
     """
     Scrape all player stats from a WhoScored match page.
     Returns (players_list, home_team, away_team, goals_home, goals_away).
