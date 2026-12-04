@@ -565,7 +565,7 @@ def save_to_db(players, match_id, gw_number, home_team, away_team,
     conn.commit()
     conn.close()
     print(f"  Saved {inserted} rows for match {match_id} (GW{gw_number}).")
-    for k in ('added', 'renamed', 'made_pickable', 'club_updated', 'flags'):
+    for k in ('added', 'renamed', 'made_pickable', 'club_updated', 'id_corrected', 'flags'):
         if sync[k]:
             print(f"  players {k}: {sync[k]}")
     return sync

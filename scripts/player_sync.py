@@ -82,7 +82,8 @@ def sync_players(conn, players):
     """`players` is the scraped list (player_name, club, player_id, position
     code). Returns a report dict; never raises -- a failure on one player is
     rolled back to a savepoint and reported as a flag."""
-    rep = {'added': [], 'renamed': [], 'made_pickable': [], 'club_updated': [], 'flags': []}
+    rep = {'added': [], 'renamed': [], 'made_pickable': [], 'club_updated': [], 'id_corrected': [],
+           'flags': []}
     cur = conn.cursor()
     for p in players:
         name, club, wsid = p.get('player_name'), p.get('club'), p.get('player_id')
@@ -129,9 +130,20 @@ def _sync_one(cur, rep, name, club, wsid, match_pos):
 
     # Existing row under this exact name.
     if by_name.get('whoscored_id') not in (None, wsid):
-        rep['flags'].append(f"{name!r}: scraped with WhoScored {wsid} but the row has "
-                            f"{by_name['whoscored_id']} -- two players with one name? left as is")
-        return
+        # No row holds this ID (by_id is None here). Same exact name AND same
+        # club as the row -> same person whose stored ID was wrong (older IDs
+        # came from name searches, which can pick a namesake); the match-page
+        # ID is authoritative, so correct it. A different club could really
+        # be a second player with the same name, so that's still only flagged.
+        if (by_name.get('club') or '') == club:
+            cur.execute("UPDATE players SET whoscored_id=? WHERE id=?", (wsid, by_name['id']))
+            rep['id_corrected'].append(f"{name}: WhoScored ID {by_name['whoscored_id']} -> {wsid}")
+            by_name = dict(by_name, whoscored_id=wsid)
+        else:
+            rep['flags'].append(f"{name!r} ({club}): scraped with WhoScored {wsid} but the row "
+                                f"({by_name.get('club') or 'no club'}) has {by_name['whoscored_id']} "
+                                f"-- two players with one name? left as is")
+            return
     if by_name.get('whoscored_id') is None:
         cur.execute("UPDATE players SET whoscored_id=? WHERE id=?", (wsid, by_name['id']))
     if by_name.get('draftable') == 0 and (by_name.get('position') or match_pos):

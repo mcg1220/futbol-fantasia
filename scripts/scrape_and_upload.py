@@ -244,6 +244,8 @@ def report_player_sync(sync):
         print(f"  ~ Now pickable: {n}")
     for c in sync.get("club_updated", []):
         print(f"  ~ Club updated: {c}")
+    for c in sync.get("id_corrected", []):
+        print(f"  ~ WhoScored ID corrected: {c}")
     for f in sync.get("flags", []):
         print(f"  ⚠️  Needs a look (left unchanged): {f}")
 
