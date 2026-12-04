@@ -131,7 +131,11 @@ def parse_incidents(row_html, player):
     if subon:
         min_on = int(subon.group(1))
         player["sub_on_min"] = min_on
-        player["minutes_played"] = 90 - min_on
+        # League rule (2026-12-04): coming on in the 90th minute or later is
+        # always worth exactly the 1-point appearance -- they can't reach 60
+        # minutes anyway. Plain 90-minus-sub-minute gave 0 (no point) at 90'
+        # and negative minutes in stoppage time.
+        player["minutes_played"] = 1 if min_on >= 90 else 90 - min_on
 
     seen = player.setdefault("_seen_incidents", set())
     for m in re.finditer(r'<span class="incident-icon"([^>]+)>', row_html):
