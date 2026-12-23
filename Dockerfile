@@ -2,6 +2,9 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
+# ca-certificates is upgraded explicitly so every build gets the latest
+# system trust store (e.g. the Oct 2026 eMudhra CA revocations), even
+# when the base image itself is cached.
 # Base tools patchright's own installer needs before it can pull in
 # Chromium's OS-level dependencies (fonts, codecs, etc.) below.
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -12,6 +15,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libdbus-glib-1-2 \
     libxt6 \
     xvfb \
+    && apt-get install -y --only-upgrade ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt .
