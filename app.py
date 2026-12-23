@@ -14,6 +14,7 @@ import urllib.request
 import urllib.parse
 import urllib.error
 import unicodedata
+import difflib
 from html.parser import HTMLParser
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -5923,13 +5924,20 @@ FOTMOB_USER_AGENT = 'futbol-fantasia/1.0 (private fantasy league)'
 _NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 
-def fotmob_page_data(path):
+def fotmob_page_data(path, fresh=False):
     """The structured data FotMob embeds in its own public pages (Next.js
     __NEXT_DATA__ -> props.pageProps), fetched as a plain, honestly-labelled
     page request. Since 2026-11-30 the /api/data/* JSON endpoints answer 401;
     the public pages carry the same objects (fixtures.allMatches,
     content.lineup) in the same shape. Raises if the page or the embedded
-    data is missing, so callers skip the pass rather than apply nothing."""
+    data is missing, so callers skip the pass rather than apply nothing.
+
+    The pages are CDN-cached for an hour. fresh=True adds a changing query
+    string so the response is current -- needed for lineups, where our own
+    first pre-lineup look would otherwise be served back to us until just
+    before kickoff."""
+    if fresh:
+        path = f"{path}?t={int(time.time())}"
     req = urllib.request.Request(f"https://www.fotmob.com{path}",
                                  headers={'User-Agent': FOTMOB_USER_AGENT})
     with urllib.request.urlopen(req, timeout=30) as resp:
@@ -6074,7 +6082,8 @@ def sync_fixture_schedule_trigger():
 # Auto-marks a rostered player 'starting' in player_start_status once their
 # real club's lineup is officially confirmed -- never earlier. FotMob shows a
 # lineup well before that (lineupType: "predicted", its own algorithmic
-# guess), which is NOT the real team news and must never be treated as one --
+# guess, or "lastStarting11", simply the club's previous XI), which is NOT the
+# real team news and must never be treated as one -- only "standard" is. This was
 # verified live against a real match 40 minutes from kickoff, where the type
 # had already flipped from "predicted" to "standard" (the same value seen on
 # an already-finished match, i.e. the real XI that actually played).
@@ -6095,13 +6104,14 @@ def fetch_fotmob_match_lineup(fotmob_id):
     """One match's lineup from FotMob. Returns (is_confirmed, home_starters,
     away_starters) -- starters are the raw player-name strings FotMob uses,
     unmatched against our own roster here (that's the caller's job).
-    is_confirmed is False for a "predicted" lineup (or if the section is
-    simply missing/errors) -- callers must never act on an unconfirmed one.
+    is_confirmed is True only for lineupType "standard"; "predicted",
+    "lastStarting11", "unavailable", a missing section or any type FotMob
+    adds later are all unconfirmed -- callers must never act on those.
     """
-    data = fotmob_page_data(f"/match/{fotmob_id}")
+    data = fotmob_page_data(f"/match/{fotmob_id}", fresh=True)
 
     lineup = data.get('content', {}).get('lineup') or {}
-    if not lineup or lineup.get('lineupType') == 'predicted':
+    if lineup.get('lineupType') != 'standard':
         return False, [], []
 
     home_starters = [p['name'] for p in lineup.get('homeTeam', {}).get('starters', [])]
@@ -6109,29 +6119,89 @@ def fetch_fotmob_match_lineup(fotmob_id):
     return True, home_starters, away_starters
 
 
+# Letters NFKD doesn't break into base letter + accent.
+_LETTER_FOLDS = str.maketrans({'ı': 'i', 'ø': 'o', 'Ø': 'O', 'ß': 'ss', 'ł': 'l', 'Ł': 'L',
+                               'đ': 'd', 'Đ': 'D', 'æ': 'ae', 'Æ': 'AE', 'œ': 'oe', 'Œ': 'OE'})
+
+# Normalized FotMob name -> normalized name here, for the ones
+# _match_starters can't work out itself (e.g. Arsenal have several Gabriels).
+FOTMOB_PLAYER_ALIASES = {
+    ('Arsenal', 'gabriel'): 'gabriel magalhaes',
+    ('Sunderland', 'timur tuterov'): 'tymur tutierov',
+    ('Newcastle', 'valentino livramento'): 'tino livramento',
+}
+
+
 def _normalize_name(name):
-    decomposed = unicodedata.normalize('NFKD', name)
+    decomposed = unicodedata.normalize('NFKD', name.translate(_LETTER_FOLDS))
     return ''.join(c for c in decomposed if not unicodedata.combining(c)).lower().strip()
 
 
+def _name_tokens(name):
+    return _normalize_name(name).replace('-', ' ').split()
+
+
+def _names_compatible(a, b):
+    """Could these be two spellings of one player? Either the same surname and
+    first two letters ("Oli"/"Oliver McBurnie"), or one name contained in the
+    other ("Alisson"/"Alisson Becker"). Only a candidate test: _match_starters
+    also requires the pairing to be unique within the club."""
+    ta, tb = _name_tokens(a), _name_tokens(b)
+    if not ta or not tb:
+        return False
+    if len(ta) > 1 and len(tb) > 1 and ta[-1] == tb[-1] and ta[0][:2] == tb[0][:2]:
+        return True
+    return set(ta) <= set(tb) or set(tb) <= set(ta)
+
+
+def _match_starters(club, starters, club_players):
+    """Which of our club_players (every player we list at that club, rostered
+    or not) are in FotMob's XI. Exact names pair off first; a leftover
+    spelling variant counts only if it is the sole candidate in both
+    directions, so an ambiguous name is left unmarked rather than guessed."""
+    by_norm = {_normalize_name(p): p for p in club_players}
+    matched, left = set(), []
+    for s in starters:
+        norm = _normalize_name(s)
+        ours = by_norm.get(FOTMOB_PLAYER_ALIASES.get((club, norm), norm))
+        if ours:
+            matched.add(ours)
+        else:
+            left.append(s)
+    # Ambiguity is judged against the whole club, exact matches included: if
+    # we list two "J. Murphy"s, a variant spelling can't be told apart.
+    for s in left:
+        ours = [p for p in club_players if _names_compatible(s, p)]
+        if len(ours) == 1 and ours[0] not in matched:
+            if sum(_names_compatible(x, ours[0]) for x in starters) == 1:
+                matched.add(ours[0])
+    return matched
+
+
 def _confidently_absent(player_name, starters):
-    """True only if no word of the player's name (3+ letters) appears in any
-    starter's name -- so a spelling/naming variant counts as 'maybe present'
-    and the player is left unmarked rather than wrongly benched."""
+    """True only if no word of the player's name (3+ letters) appears, or
+    nearly appears ("Tutierov"/"Tuterov"), in any starter's name -- so a
+    spelling/naming variant counts as 'maybe present' and the player is left
+    unmarked rather than wrongly benched."""
     ours = {t for t in _normalize_name(player_name).replace('-', ' ').split() if len(t) >= 3}
     theirs = set()
     for n in starters:
         theirs |= set(_normalize_name(n).replace('-', ' ').split())
-    return bool(ours) and not (ours & theirs)
+    if not ours or ours & theirs:
+        return False
+    return not any(len(a) >= 5 and len(b) >= 5 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8
+                   for a in ours for b in theirs)
 
 
 def sync_confirmed_lineups(conn, season=DRAFT_SEASON):
     """For every fixture kicking off soon (within LINEUP_CHECK_WINDOW) whose
     result isn't in yet, checks FotMob for a confirmed lineup and marks any
     rostered player found in it as 'starting' for that gw -- see the section
-    docstring above for why this never sets 'not_starting'. Matches by exact
-    accent-insensitive name only, no fuzzy matching (a miss here just leaves
-    a player unmarked; a wrong fuzzy match could mislabel a real starter).
+    comment above for when it also sets 'not_starting'. Names match exactly
+    (accent-insensitive), or as an unambiguous spelling variant within the
+    player's own club (see _match_starters). Rostered players at either club
+    who are neither clearly in nor clearly out are left alone and returned in
+    'unmatched' so naming gaps are visible.
     Does not commit -- caller commits. Returns a summary dict."""
     now = now_eastern_naive()
     candidates = conn.execute("""
@@ -6141,7 +6211,7 @@ def sync_confirmed_lineups(conn, season=DRAFT_SEASON):
           AND f.match_date IS NOT NULL AND f.kickoff_time IS NOT NULL
     """, (season,)).fetchall()
 
-    checked, confirmed, marked_starting, marked_not_starting, errors = 0, 0, [], [], []
+    checked, confirmed, marked_starting, marked_not_starting, unmatched, errors = 0, 0, [], [], [], []
     for row in candidates:
         kickoff = datetime.strptime(f"{row['match_date']} {row['kickoff_time']}", '%Y-%m-%d %H:%M')
         if not (now <= kickoff <= now + LINEUP_CHECK_WINDOW):
@@ -6156,15 +6226,22 @@ def sync_confirmed_lineups(conn, season=DRAFT_SEASON):
             continue
         confirmed += 1
 
+        team_starters = {row['home_club']: home_starters, row['away_club']: away_starters}
         starter_norms = {_normalize_name(n) for n in home_starters + away_starters}
+        starting = set()
+        for club, starters in team_starters.items():
+            club_players = [p['name'] for p in conn.execute(
+                "SELECT name FROM players WHERE club=?", (club,)).fetchall()]
+            starting |= _match_starters(club, starters, club_players)
         rostered = conn.execute("""
             SELECT DISTINCT player_name FROM rosters
             WHERE gw_start<=? AND (gw_end IS NULL OR gw_end>=?)
         """, (row['gw_number'], row['gw_number'])).fetchall()
 
         for r in rostered:
-            if _normalize_name(r['player_name']) not in starter_norms:
+            if r['player_name'] not in starting and _normalize_name(r['player_name']) not in starter_norms:
                 continue
+            starting.add(r['player_name'])
             existing = conn.execute("""
                 SELECT status FROM player_start_status WHERE player_name=? AND gw=? AND season=?
             """, (r['player_name'], row['gw_number'], season)).fetchone()
@@ -6178,16 +6255,18 @@ def sync_confirmed_lineups(conn, season=DRAFT_SEASON):
             """, (r['player_name'], row['gw_number'], season, now.isoformat()))
             marked_starting.append(f"GW{row['gw_number']}: {r['player_name']}")
 
-        team_starters = {row['home_club']: home_starters, row['away_club']: away_starters}
         players_in_match = conn.execute("""
             SELECT DISTINCT r.player_name, p.club FROM rosters r JOIN players p ON p.name = r.player_name
             WHERE r.gw_start<=? AND (r.gw_end IS NULL OR r.gw_end>=?) AND p.club IN (?, ?)
         """, (row['gw_number'], row['gw_number'], row['home_club'], row['away_club'])).fetchall()
         for r in players_in_match:
+            if r['player_name'] in starting:
+                continue
             starters = team_starters.get(r['club']) or []
             if len(starters) < 11:
                 continue  # incomplete XI from FotMob -- don't judge anyone on it
             if not _confidently_absent(r['player_name'], starters):
+                unmatched.append(f"GW{row['gw_number']}: {r['player_name']}")
                 continue
             existing = conn.execute("""
                 SELECT status, updated_by FROM player_start_status WHERE player_name=? AND gw=? AND season=?
@@ -6207,6 +6286,7 @@ def sync_confirmed_lineups(conn, season=DRAFT_SEASON):
         "confirmed": confirmed,
         "marked_starting": marked_starting,
         "marked_not_starting": marked_not_starting,
+        "unmatched": unmatched,
         "errors": errors,
     }
 
@@ -6231,6 +6311,7 @@ def sync_lineups_trigger():
                       f"{result['confirmed']} confirmed, "
                       f"{len(result['marked_starting'])} player(s) marked starting, "
                       f"{len(result['marked_not_starting'])} marked not starting, "
+                      f"{len(result['unmatched'])} name(s) unclear, "
                       f"{len(result['errors'])} error(s)",
                       result)
         conn.commit()
