@@ -266,7 +266,9 @@
 
       } else if (data.status === 'error') {
         banner.className = 'scraper-banner banner-error';
-        const reason = data.error ? `: ${data.error}` : '. Try again or check logs.';
+        // Can contain raw exception text, so escape it before it goes into innerHTML.
+        const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+        const reason = data.error ? `: ${esc(data.error)}` : '. Try again or check logs.';
         banner.innerHTML = `❌ Scraper failed at ${data.completed_at}${reason} · <a href="/scraper-log" style="color:inherit;text-decoration:underline">View Log</a>`;
         banner.style.display = 'block';
         document.querySelectorAll('.scrape-btn').forEach(b => {

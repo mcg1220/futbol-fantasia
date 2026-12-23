@@ -421,11 +421,37 @@ def scrape_saves(page, match_id, home_team, away_team, home_players, away_player
         return False
 
 
+class IncompleteScrape(Exception):
+    """The match was only partly captured. Saving it would score the missing
+    stats as 0, and a normal re-run skips players already saved, so callers
+    must not save anything."""
+
+
+# Every side always has at least its starting XI. A total-count check alone
+# lets a scrape with one whole side missing through.
+MIN_PLAYERS_PER_SIDE = 11
+
+
+def squad_problem(players, home_team, away_team):
+    """Why this squad can't be a complete match, or None if it looks fine."""
+    if not home_team or not away_team:
+        return "couldn't read the team names"
+    home = sum(1 for p in players if p.get("club") == home_team)
+    away = sum(1 for p in players if p.get("club") == away_team)
+    if home < MIN_PLAYERS_PER_SIDE or away < MIN_PLAYERS_PER_SIDE:
+        return f"only {home} {home_team} / {away} {away_team} players captured"
+    return None
+
+
+SAVES_RETRY_WAIT_SECONDS = 5
+
+
 # def scrape_match(match_id, headless=True):
 def scrape_match(match_id, headless=True):
     """
     Scrape all player stats from a WhoScored match page.
     Returns (players_list, home_team, away_team, goals_home, goals_away).
+    Raises IncompleteScrape if any part of the match couldn't be captured.
     """
     url = build_match_url(match_id)
     print(f"Scraping: {url}")
@@ -436,7 +462,6 @@ def scrape_match(match_id, headless=True):
     away_team = ""
     goals_home = 0
     goals_away = 0
-    tab_failures = []  # track which tabs failed to load for end-of-run reporting
 
     # with sync_playwright() as p:
         # browser = NewBrowser(p, headless=headless)
@@ -466,18 +491,16 @@ def scrape_match(match_id, headless=True):
                 home_team = page.locator(".home .team-link").first.inner_text(timeout=5000).strip()
                 away_team = page.locator(".away .team-link").first.inner_text(timeout=5000).strip()
                 print(f"  Teams: {home_team} vs {away_team}")
-            except:
-                print("  Warning: could not read team names")
+            except Exception:
+                raise IncompleteScrape("couldn't read the team names (page didn't load properly)")
 
             try:
                 score_text = page.locator(".result").first.inner_text(timeout=5000).strip()
                 parts = re.split(r'[:\-]', score_text)
-                if len(parts) == 2:
-                    goals_home = parse_int(parts[0])
-                    goals_away = parse_int(parts[1])
+                goals_home, goals_away = (int(x) for x in parts)
                 print(f"  Score: {goals_home}-{goals_away}")
-            except:
-                print("  Warning: could not read score")
+            except Exception:
+                raise IncompleteScrape("no score on the page (match may not have been played yet)")
 
             for tab in TABS:
                 print(f"  Scraping {tab} tab...")
@@ -485,18 +508,23 @@ def scrape_match(match_id, headless=True):
 
                 home_container = f"statistics-table-home-{tab}"
                 home_ok = click_tab(page, "home", tab, home_container)
-                scrape_team_tab(page, home_container, home_team, home_players)
+                # Stop at the first missing tab: the match can't be saved without
+                # it, and retrying the rest would run into scrape_gw.py's timeout.
                 if not home_ok:
-                    tab_failures.append(f"home/{tab}")
+                    raise IncompleteScrape(f"{home_team} {tab} stats didn't load")
+                scrape_team_tab(page, home_container, home_team, home_players)
 
                 away_container = f"statistics-table-away-{tab}"
                 away_ok = click_tab(page, "away", tab, away_container)
-                scrape_team_tab(page, away_container, away_team, away_players)
                 if not away_ok:
-                    tab_failures.append(f"away/{tab}")
+                    raise IncompleteScrape(f"{away_team} {tab} stats didn't load")
+                scrape_team_tab(page, away_container, away_team, away_players)
 
             print("  Scraping saves...")
-            scrape_saves(page, match_id, home_team, away_team, home_players, away_players)
+            if not scrape_saves(page, match_id, home_team, away_team, home_players, away_players):
+                time.sleep(SAVES_RETRY_WAIT_SECONDS)
+                if not scrape_saves(page, match_id, home_team, away_team, home_players, away_players):
+                    raise IncompleteScrape("goalkeeper saves didn't load")
         finally:
             # Guaranteed even if something above raises — an unclosed browser
             # is an orphaned Chromium process that keeps eating memory long
@@ -506,10 +534,9 @@ def scrape_match(match_id, headless=True):
     all_players = list(home_players.values()) + list(away_players.values())
     print(f"  Scraped {len(home_players)} home, {len(away_players)} away players.")
 
-    if tab_failures:
-        print(f"  ⚠️⚠️  TAB LOAD FAILURES this match: {', '.join(tab_failures)} — "
-              f"related stat categories may be incomplete. Consider re-scraping "
-              f"this match_id with --rescrape.")
+    problem = squad_problem(all_players, home_team, away_team)
+    if problem:
+        raise IncompleteScrape(problem)
 
     return all_players, home_team, away_team, goals_home, goals_away
 
@@ -654,14 +681,13 @@ if __name__ == "__main__":
     parser.add_argument("--visible",  action="store_true")
     args = parser.parse_args()
 
-    players, home_team, away_team, goals_home, goals_away = scrape_match(
-        args.match_id, headless=not args.visible
-    )
-
-    if len(players) < MIN_EXPECTED_PLAYERS:
-        # Don't persist a failed scrape — saving here would overwrite real
-        # data with a bogus 0-0 score and empty stat rows.
-        compare_with_db(players, args.match_id)
+    try:
+        players, home_team, away_team, goals_home, goals_away = scrape_match(
+            args.match_id, headless=not args.visible
+        )
+    except IncompleteScrape as e:
+        # scrape_gw.py reads the reason off this line for the Scraper Log.
+        print(f"SCRAPE FAILED: {e}")
         sys.exit(1)
 
     if args.compare:

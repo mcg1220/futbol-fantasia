@@ -22,6 +22,14 @@ from types import SimpleNamespace
 from init_db import DB_PATH
 
 
+MATCH_TIMEOUT_SECONDS = 120
+
+
+def last_line(text):
+    lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
+    return lines[-1][:300] if lines else ""
+
+
 def run_match_scrape(cmd, timeout):
     """
     Runs a single match's scraper.py with a hard wall-clock timeout, killing
@@ -95,14 +103,15 @@ def scrape_gw(gw_number, rescrape=False, compare=False, delay=4, season='2026-27
         print(f"\n[{home_club} vs {away_club}] match_id={match_id}")
         print(f"PROGRESS:{json.dumps({'gw': gw_number, 'match_index': i, 'match_total': len(matches), 'home': home_club, 'away': away_club, 'stage': 'scraping'})}", flush=True)
 
-        cmd = [sys.executable, "scraper.py", "--match_id", str(match_id), "--gw", str(gw_number)]
+        # -u: unbuffered, so a timed-out match still shows how far it got.
+        cmd = [sys.executable, "-u", "scraper.py", "--match_id", str(match_id), "--gw", str(gw_number)]
         if rescrape:
             cmd.append("--rescrape")
         if compare:
             cmd.append("--compare")
 
         try:
-            result = run_match_scrape(cmd, timeout=120)
+            result = run_match_scrape(cmd, timeout=MATCH_TIMEOUT_SECONDS)
             output = result.stdout
 
             # Always surface tab-load failure warnings, regardless of which
@@ -115,8 +124,9 @@ def scrape_gw(gw_number, rescrape=False, compare=False, delay=4, season='2026-27
                         results["tab_failures"].append(f"{home_club} vs {away_club}: {line.strip()}")
 
             if "SCRAPE FAILED" in output:
-                results["errors"].append(f"{home_club} vs {away_club}: 0 players captured — match likely not played yet")
-                print(f"  ❌ SCRAPE FAILED — 0 players captured (match likely not played yet)")
+                reason = next(l for l in output.splitlines() if "SCRAPE FAILED" in l).split("SCRAPE FAILED", 1)[1].strip(" :—")
+                results["errors"].append(f"{home_club} vs {away_club}: not saved — {reason}")
+                print(f"  ❌ SCRAPE FAILED — not saved: {reason}")
                 outcome = "error"
             elif "✅ Perfect match!" in output:
                 results["perfect"].append(f"{home_club} vs {away_club}")
@@ -134,7 +144,7 @@ def scrape_gw(gw_number, rescrape=False, compare=False, delay=4, season='2026-27
                         results["discrepancies"].append(f"{home_club} vs {away_club}: {line.strip()}")
                 outcome = "discrepancy"
             elif result.returncode != 0:
-                results["errors"].append(f"{home_club} vs {away_club}: scraper error")
+                results["errors"].append(f"{home_club} vs {away_club}: scraper error — {last_line(result.stderr) or 'no details'}")
                 print(f"  ❌ Error")
                 if result.stderr:
                     print(f"     {result.stderr[-800:]}")  # tail of stderr has the actual exception
@@ -145,9 +155,10 @@ def scrape_gw(gw_number, rescrape=False, compare=False, delay=4, season='2026-27
                         print(f"  {line.strip()}")
                 outcome = "saved"
 
-        except subprocess.TimeoutExpired:
-            results["errors"].append(f"{home_club} vs {away_club}: timeout")
-            print(f"  ❌ Timeout")
+        except subprocess.TimeoutExpired as e:
+            step = last_line(e.output) or "starting up"
+            results["errors"].append(f"{home_club} vs {away_club}: timed out after {MATCH_TIMEOUT_SECONDS}s (last step: {step})")
+            print(f"  ❌ Timeout (last step: {step})")
             outcome = "timeout"
 
         print(f"PROGRESS:{json.dumps({'gw': gw_number, 'match_index': i, 'match_total': len(matches), 'home': home_club, 'away': away_club, 'stage': 'done', 'outcome': outcome})}", flush=True)

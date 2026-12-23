@@ -648,7 +648,9 @@ def run_scraper_background(proc, gw, started_at, trigger='manual', watchdog_kill
                 reason = stderr_tail[-1] if stderr_tail else "no output — check server logs"
                 error_msg = f"Scraper crashed before producing results for GW{gw}: {reason}"
             elif agg["errors"] == total:
-                error_msg = f"{total}/{total} matches not played yet — nothing to scrape for GW{gw}."
+                first = agg["detail"]["errors"][0]
+                error_msg = (f"GW{gw}: {first}" if total == 1 else
+                             f"None of the {total} matches could be scraped for GW{gw}. First error: {first}")
             else:
                 error_msg = f"{agg['errors']}/{total} matches failed to scrape for GW{gw}."
             save_scraper_run(gw, gw, started_at, completed_at, "error", agg, error_msg, trigger=trigger)
