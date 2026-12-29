@@ -786,6 +786,8 @@ a.matchup-vs:hover { background: var(--bg-row-alt); color: var(--pl-magenta); }
 .avatar-menu button:hover { background: var(--pl-magenta-bg); color: var(--pl-magenta); }
 
 .standings-team-cell { display: flex; align-items: center; gap: 10px; }
+a.team-link { color: inherit; text-decoration: none; }
+a.team-link:hover .manager-name { color: var(--pl-magenta); text-decoration: underline; }
 
 /* ── Team name inline edit ───────────────────────────────────────────────── */
 .team-name-row { display: flex; align-items: center; gap: 6px; }

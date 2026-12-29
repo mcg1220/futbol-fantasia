@@ -29,7 +29,7 @@
         <tr {% if loop.index == 4 %}class="playoff-cutoff"{% endif %}>
           <td class="col-rank rank-num">{{ loop.index }}</td>
           <td class="col-team">
-            <div class="standings-team-cell">
+            <a href="/team/{{ row.id }}" class="standings-team-cell team-link" title="View {{ row.name }}'s team">
               {% if row.photo_path %}
               <img src="{{ url_for('static', filename=row.photo_path) }}" class="team-avatar team-avatar-sm" />
               {% else %}
@@ -39,7 +39,7 @@
                 <span class="manager-name">{{ row.name }}</span>
                 <span class="team-name">{{ row.team_name }}</span>
               </div>
-            </div>
+            </a>
           </td>
           <td class="col-stat stat-win">{{ row.wins }}</td>
           <td class="col-stat stat-loss">{{ row.losses }}</td>
@@ -87,7 +87,7 @@
         {% set ts = top_scorers.get(mgr.id) %}
         <tr>
           <td class="col-team">
-            <div class="standings-team-cell">
+            <a href="/team/{{ mgr.id }}" class="standings-team-cell team-link" title="View {{ mgr.name }}'s team">
               {% if mgr.photo_path %}
               <img src="{{ url_for('static', filename=mgr.photo_path) }}" class="team-avatar team-avatar-sm" />
               {% else %}
@@ -97,7 +97,7 @@
                 <span class="manager-name">{{ mgr.name }}</span>
                 <span class="team-name">{{ mgr.team_name }}</span>
               </div>
-            </div>
+            </a>
           </td>
           {% if ts %}
           <td style="text-align:left">{{ ts.player_name }}{% if ts.is_bench %}<span class="ts-asterisk">*</span>{% endif %}</td>
