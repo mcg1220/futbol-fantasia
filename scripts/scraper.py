@@ -37,7 +37,7 @@ INCIDENT_TYPE_MAP = {
     "16": "goals",
     "1":  "assists",
     "13": "assists",
-    "15": "assists",
+    # "15": "assists",
     "61": "assists",
     "74": "assists",
     "2":  "own_goals",
@@ -50,7 +50,7 @@ INCIDENT_TYPE_MAP = {
 # INCIDENT_TYPE_MAP below rather than mapped directly, to avoid falsely
 # crediting every last-man-tackle as an assist (LMT is tracked independently
 # via SATISFIER_STAT_MAP's "tacklelastman" satisfier).
-AMBIGUOUS_ASSIST_TYPE = ["7","8"]
+AMBIGUOUS_ASSIST_TYPE = ["7","8","15"]
 
 SATISFIER_STAT_MAP = {
     "yellowcard":           "yellow_cards",
